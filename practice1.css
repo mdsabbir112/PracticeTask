@@ -51,11 +51,11 @@ div{
     /* background-position: center; */
     background-repeat: no-repeat;
     background-size: cover;
-    background-image: url('desk1.jpg');
+    background-image: url('../images/desk1.jpg');
 }
 
 .image{
-    background-image: url('old.jpg');
+    background-image: url('../images/old.jpg');
      background-size: contain;
      /* background-repeat: repeat-x; */
      height: 1000px;
